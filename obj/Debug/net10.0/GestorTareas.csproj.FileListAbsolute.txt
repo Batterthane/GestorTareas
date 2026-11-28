@@ -1,0 +1,14 @@
+C:\Users\Acer\GestorTareas\bin\Debug\net10.0\GestorTareas.exe
+C:\Users\Acer\GestorTareas\bin\Debug\net10.0\GestorTareas.deps.json
+C:\Users\Acer\GestorTareas\bin\Debug\net10.0\GestorTareas.runtimeconfig.json
+C:\Users\Acer\GestorTareas\bin\Debug\net10.0\GestorTareas.dll
+C:\Users\Acer\GestorTareas\bin\Debug\net10.0\GestorTareas.pdb
+C:\Users\Acer\GestorTareas\obj\Debug\net10.0\GestorTareas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\GestorTareas\obj\Debug\net10.0\GestorTareas.AssemblyInfoInputs.cache
+C:\Users\Acer\GestorTareas\obj\Debug\net10.0\GestorTareas.AssemblyInfo.cs
+C:\Users\Acer\GestorTareas\obj\Debug\net10.0\GestorTareas.csproj.CoreCompileInputs.cache
+C:\Users\Acer\GestorTareas\obj\Debug\net10.0\GestorTareas.dll
+C:\Users\Acer\GestorTareas\obj\Debug\net10.0\refint\GestorTareas.dll
+C:\Users\Acer\GestorTareas\obj\Debug\net10.0\GestorTareas.pdb
+C:\Users\Acer\GestorTareas\obj\Debug\net10.0\GestorTareas.genruntimeconfig.cache
+C:\Users\Acer\GestorTareas\obj\Debug\net10.0\ref\GestorTareas.dll
